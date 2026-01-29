@@ -1,2 +1,26 @@
 # Learn-OOPs
 OOPs practice regarding to the system.
+
+This repo covers all OOPs concept as industry level.
+It covers concepts like:
+1. Class and Obj (example)
+2. Class has data/attribute and func/methods
+    > Code walkthrough
+    > attributes get called itself, methods are called manually
+3. Why Python is called OOP? - everything in Python is an object (data structure, data type etc)
+4. Advantages of OOPS:
+    > You can create your own datatype
+    > code reusability
+    > debugging
+    > easy to colab
+
+
+5. End to end Project (Chatbook class)
+    > function vs method
+    > magic method or dunder method
+    > self
+    > You can create attribute outside class as well
+
+    > encapsulation
+    > getter and setter
+    > static method
