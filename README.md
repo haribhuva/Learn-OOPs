@@ -15,7 +15,7 @@ It covers concepts like:
     > easy to colab
 
 
-5. End to end Project (Chatbook class)
+5. End to end Project (Meida class)
     > function vs method
     > magic method or dunder method
     > self
